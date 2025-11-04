@@ -1,0 +1,21 @@
+<%- include('partials/header', { pageTitle: "Register", loggedIn: true }) %>
+
+  <main>
+    <h2>Login to your account</h2>
+    <form action="/login" method="POST">
+      <input type="text" name="username" placeholder="Username" required>
+      <input type="password" name="password" placeholder="Password" required>
+      <button type="submit">Log In</button>
+    </form>
+
+    <hr />
+
+    <h2>Create account</h2>
+    <form action="/signup" method="POST">
+      <input type="text" name="username" placeholder="Username" required>
+      <input type="password" name="password" placeholder="Password" required>
+      <button type="submit">Sign Up</button>
+    </form>
+  </main>
+
+<%- include('partials/footer') %>
